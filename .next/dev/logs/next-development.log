@@ -1,0 +1,10 @@
+{"timestamp":"00:00:21.916","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:26.356","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:40.282","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:45.095","source":"Server","level":"ERROR","message":"⨯ Error: Unknown database 'crud_app'"}
+{"timestamp":"00:00:45.285","source":"Server","level":"ERROR","message":"⨯ Error: Unknown database 'crud_app'"}
+{"timestamp":"00:01:04.988","source":"Server","level":"ERROR","message":"⨯ Error: Unknown database 'crud_app'"}
+{"timestamp":"00:01:12.153","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:12.278","source":"Server","level":"ERROR","message":"⨯ Error: Unknown database 'crud_app'"}
+{"timestamp":"00:01:12.328","source":"Server","level":"ERROR","message":"⨯ Error: Unknown database 'crud_app'"}
+{"timestamp":"00:06:57.972","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}

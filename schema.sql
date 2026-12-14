@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS crud_app;
+USE crud_app;
+
+CREATE TABLE IF NOT EXISTS todos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(200) NOT NULL,
+  note VARCHAR(500) NOT NULL DEFAULT '',
+  priority ENUM('low', 'medium', 'high') NOT NULL DEFAULT 'medium',
+  completed TINYINT(1) NOT NULL DEFAULT 0,
+  due_date DATE DEFAULT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

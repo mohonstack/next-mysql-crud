@@ -1,0 +1,10 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/todos/route.js")
+R.c("server/chunks/node_modules_next_dist_0m3t4x-l-3q5n._.js")
+R.c("server/chunks/node_modules_mysql2_19y6kn66kesnv._.js")
+R.c("server/chunks/node_modules_iconv-lite_12srlmpf8vcez._.js")
+R.c("server/chunks/node_modules_aws-ssl-profiles_lib_01dda_myp7q4k._.js")
+R.c("server/chunks/node_modules_044e3f17gj_hv._.js")
+R.c("server/chunks/[root-of-the-server]__07bn9s98ucs6f._.js")
+R.c("server/chunks/_next-internal_server_app_api_todos_route_actions_mjs_09q8s4_wwvi6d._.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/todos/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/todos/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
